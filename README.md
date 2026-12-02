@@ -1,27 +1,27 @@
+# Web Development Lab Assignment 3
 
-# My Personal Portfolio Website
+## Responsive Personal Portfolio Website
 
-## About
-This is my personal portfolio website created as part of Web Development Lab Assignment 2.
+This project is an updated version of my personal portfolio website, created using HTML and CSS.
 
-## Technologies Used
-- HTML
-- CSS
-- Google Fonts
-
-## Sections
-- About Me
-- Skills
-- Projects
-- Contact
-
-## Features
-- Navigation bar
-- Skills table
+### Features
+- Header with navigation links using Flexbox
+- Hero section with profile image and animated heading
+- About Me section
+- Skills section using CSS Grid
+- Projects section using CSS Grid
 - Contact form
-- Hover effects
-- Back to Top button
-- Responsive layout
+- Hover effects and CSS animations
+- Responsive layout for mobile, tablet and desktop screens
 
-## Author
-Vishal Tomer
+### Technologies Used
+- HTML5
+- CSS3
+
+### Responsive Breakpoints
+- Mobile: 600px and below
+- Tablet: 601px to 900px
+- Desktop: Above 900px
+
+### What I Learned
+I learned how to use Flexbox, CSS Grid, media queries, transitions, transforms and keyframe animations to create a responsive website.
